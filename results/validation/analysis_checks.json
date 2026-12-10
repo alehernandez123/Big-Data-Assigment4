@@ -1,0 +1,25 @@
+{
+  "purpose": "Analysis software validation with synthetic temporary fixtures only; no performance results",
+  "data_kind": "synthetic_test_fixture",
+  "checks_passed": 14,
+  "checks": [
+    "known median and inclusive quartiles",
+    "complete configuration and sample validation",
+    "separate basic-relative and same-method ratios",
+    "warmups excluded from all aggregates",
+    "four watermarked fixture plots and reproducibility outputs generated",
+    "partial timeout samples retained and excluded with explanation",
+    "missing baseline yields empty ratios instead of fabricated values",
+    "rejected inconsistent physical_machines",
+    "rejected inconsistent end_to_end_seconds",
+    "rejected inconsistent timing_mode",
+    "rejected inconsistent repetition",
+    "rejected inconsistent result_sha256",
+    "rejected inconsistent setup_seconds",
+    "rejected inconsistent sampled_max_process_tree_rss_bytes"
+  ],
+  "source_sha256": {
+    "experiments\\analyze_results.py": "c0c6985a63f7765e0f040ad982ab6db0d40981b0de72ad79dd97df14f7ae85f8",
+    "tests\\check_analysis.py": "ce8a2565627556a1b2073709ef942ecac22b2f5ebf039d89a2dcba94471a1950"
+  }
+}
