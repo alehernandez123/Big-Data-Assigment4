@@ -1,0 +1,173 @@
+{
+  "purpose": "Correctness and worker placement only; not benchmark evidence",
+  "full_output_checks": 56,
+  "invalid_input_checks": 4,
+  "build": {
+    "command": [
+      "gcc",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fopenmp",
+      "-shared",
+      "c/matrix_kernels.c",
+      "-o",
+      "build/matrix_kernels.dll"
+    ],
+    "compiler": "gcc (Rev6, Built by MSYS2 project) 16.2.0\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+    "source_sha256": "39638f40523b6e838a6d571eb1a752119ae3d9aed74670decfe689d7c42a4bf4"
+  },
+  "packages": {
+    "dask": "2026.11.0",
+    "distributed": "2026.11.0",
+    "numpy": "2.3.5",
+    "psutil": "7.2.2"
+  },
+  "source_sha256": {
+    "c\\matrix_kernels.c": "39638f40523b6e838a6d571eb1a752119ae3d9aed74670decfe689d7c42a4bf4",
+    "assignment4\\__init__.py": "deee7cbcb47e1b2918f75ca19ca51b420636b14695ea63277761f91c66d68f84",
+    "assignment4\\distributed.py": "e32529c4f16052325bebf05adef8d0c6ce24139dc828ed10d9d3512cfa708fc3",
+    "assignment4\\native.py": "b4a6a644d96d9b116daae9acc8595bbb7db37c62443f69c0465b76633f7454fe",
+    "tests\\check_correctness.py": "522bec6d46eb1f41e7c9991c35f47045348a79963738ee44343cabcd0e6efa28"
+  },
+  "reference": "Independent Python integer i-j-k loops",
+  "worker_records": [
+    {
+      "workers": 1,
+      "inventory": {
+        "tcp://127.0.0.1:64702": {
+          "pid": 13652,
+          "hostname": "PC_Ale",
+          "threads": 1,
+          "native_thread_controls": {
+            "OMP_NUM_THREADS": "1",
+            "OMP_DYNAMIC": "FALSE",
+            "OMP_THREAD_LIMIT": "1",
+            "OMP_MAX_ACTIVE_LEVELS": "1",
+            "OMP_PROC_BIND": "FALSE",
+            "OMP_WAIT_POLICY": "PASSIVE",
+            "OPENBLAS_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1"
+          }
+        }
+      }
+    },
+    {
+      "workers": 2,
+      "inventory": {
+        "tcp://127.0.0.1:64722": {
+          "pid": 24392,
+          "hostname": "PC_Ale",
+          "threads": 1,
+          "native_thread_controls": {
+            "OMP_NUM_THREADS": "1",
+            "OMP_DYNAMIC": "FALSE",
+            "OMP_THREAD_LIMIT": "1",
+            "OMP_MAX_ACTIVE_LEVELS": "1",
+            "OMP_PROC_BIND": "FALSE",
+            "OMP_WAIT_POLICY": "PASSIVE",
+            "OPENBLAS_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1"
+          }
+        },
+        "tcp://127.0.0.1:64725": {
+          "pid": 5648,
+          "hostname": "PC_Ale",
+          "threads": 1,
+          "native_thread_controls": {
+            "OMP_NUM_THREADS": "1",
+            "OMP_DYNAMIC": "FALSE",
+            "OMP_THREAD_LIMIT": "1",
+            "OMP_MAX_ACTIVE_LEVELS": "1",
+            "OMP_PROC_BIND": "FALSE",
+            "OMP_WAIT_POLICY": "PASSIVE",
+            "OPENBLAS_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1"
+          }
+        }
+      }
+    },
+    {
+      "workers": 4,
+      "inventory": {
+        "tcp://127.0.0.1:64855": {
+          "pid": 11932,
+          "hostname": "PC_Ale",
+          "threads": 1,
+          "native_thread_controls": {
+            "OMP_NUM_THREADS": "1",
+            "OMP_DYNAMIC": "FALSE",
+            "OMP_THREAD_LIMIT": "1",
+            "OMP_MAX_ACTIVE_LEVELS": "1",
+            "OMP_PROC_BIND": "FALSE",
+            "OMP_WAIT_POLICY": "PASSIVE",
+            "OPENBLAS_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1"
+          }
+        },
+        "tcp://127.0.0.1:64856": {
+          "pid": 31484,
+          "hostname": "PC_Ale",
+          "threads": 1,
+          "native_thread_controls": {
+            "OMP_NUM_THREADS": "1",
+            "OMP_DYNAMIC": "FALSE",
+            "OMP_THREAD_LIMIT": "1",
+            "OMP_MAX_ACTIVE_LEVELS": "1",
+            "OMP_PROC_BIND": "FALSE",
+            "OMP_WAIT_POLICY": "PASSIVE",
+            "OPENBLAS_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1"
+          }
+        },
+        "tcp://127.0.0.1:64858": {
+          "pid": 14428,
+          "hostname": "PC_Ale",
+          "threads": 1,
+          "native_thread_controls": {
+            "OMP_NUM_THREADS": "1",
+            "OMP_DYNAMIC": "FALSE",
+            "OMP_THREAD_LIMIT": "1",
+            "OMP_MAX_ACTIVE_LEVELS": "1",
+            "OMP_PROC_BIND": "FALSE",
+            "OMP_WAIT_POLICY": "PASSIVE",
+            "OPENBLAS_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1"
+          }
+        },
+        "tcp://127.0.0.1:64864": {
+          "pid": 25200,
+          "hostname": "PC_Ale",
+          "threads": 1,
+          "native_thread_controls": {
+            "OMP_NUM_THREADS": "1",
+            "OMP_DYNAMIC": "FALSE",
+            "OMP_THREAD_LIMIT": "1",
+            "OMP_MAX_ACTIVE_LEVELS": "1",
+            "OMP_PROC_BIND": "FALSE",
+            "OMP_WAIT_POLICY": "PASSIVE",
+            "OPENBLAS_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1"
+          }
+        }
+      }
+    }
+  ],
+  "physical_machines": 1,
+  "local_execution_instructor_permission": "pending"
+}
