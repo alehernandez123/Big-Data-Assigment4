@@ -27,8 +27,9 @@
   "source_sha256": {
     "c\\matrix_kernels.c": "39638f40523b6e838a6d571eb1a752119ae3d9aed74670decfe689d7c42a4bf4",
     "assignment4\\__init__.py": "deee7cbcb47e1b2918f75ca19ca51b420636b14695ea63277761f91c66d68f84",
-    "assignment4\\distributed.py": "e32529c4f16052325bebf05adef8d0c6ce24139dc828ed10d9d3512cfa708fc3",
+    "assignment4\\distributed.py": "3153b04c32ea96376dff2f00b2858f660f8eb11ec7a81c4f0fee738d33444a85",
     "assignment4\\native.py": "b4a6a644d96d9b116daae9acc8595bbb7db37c62443f69c0465b76633f7454fe",
+    "assignment4\\resources.py": "1b676a36bd18e368c62a93a8484ef6324d0e2436b3c967ffe4d8c00f319399a1",
     "tests\\check_correctness.py": "522bec6d46eb1f41e7c9991c35f47045348a79963738ee44343cabcd0e6efa28"
   },
   "reference": "Independent Python integer i-j-k loops",
@@ -36,8 +37,8 @@
     {
       "workers": 1,
       "inventory": {
-        "tcp://127.0.0.1:64702": {
-          "pid": 13652,
+        "tcp://127.0.0.1:59855": {
+          "pid": 31188,
           "hostname": "PC_Ale",
           "threads": 1,
           "native_thread_controls": {
@@ -58,8 +59,8 @@
     {
       "workers": 2,
       "inventory": {
-        "tcp://127.0.0.1:64722": {
-          "pid": 24392,
+        "tcp://127.0.0.1:59874": {
+          "pid": 18992,
           "hostname": "PC_Ale",
           "threads": 1,
           "native_thread_controls": {
@@ -75,8 +76,8 @@
             "NUMEXPR_NUM_THREADS": "1"
           }
         },
-        "tcp://127.0.0.1:64725": {
-          "pid": 5648,
+        "tcp://127.0.0.1:59877": {
+          "pid": 3724,
           "hostname": "PC_Ale",
           "threads": 1,
           "native_thread_controls": {
@@ -97,8 +98,8 @@
     {
       "workers": 4,
       "inventory": {
-        "tcp://127.0.0.1:64855": {
-          "pid": 11932,
+        "tcp://127.0.0.1:59908": {
+          "pid": 24928,
           "hostname": "PC_Ale",
           "threads": 1,
           "native_thread_controls": {
@@ -114,8 +115,8 @@
             "NUMEXPR_NUM_THREADS": "1"
           }
         },
-        "tcp://127.0.0.1:64856": {
-          "pid": 31484,
+        "tcp://127.0.0.1:59911": {
+          "pid": 19664,
           "hostname": "PC_Ale",
           "threads": 1,
           "native_thread_controls": {
@@ -131,8 +132,8 @@
             "NUMEXPR_NUM_THREADS": "1"
           }
         },
-        "tcp://127.0.0.1:64858": {
-          "pid": 14428,
+        "tcp://127.0.0.1:59914": {
+          "pid": 16644,
           "hostname": "PC_Ale",
           "threads": 1,
           "native_thread_controls": {
@@ -148,8 +149,8 @@
             "NUMEXPR_NUM_THREADS": "1"
           }
         },
-        "tcp://127.0.0.1:64864": {
-          "pid": 25200,
+        "tcp://127.0.0.1:59917": {
+          "pid": 36468,
           "hostname": "PC_Ale",
           "threads": 1,
           "native_thread_controls": {

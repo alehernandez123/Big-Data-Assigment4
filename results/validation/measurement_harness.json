@@ -1,0 +1,236 @@
+{
+  "purpose": "Measurement harness functional checks only, not a performance/scaling campaign",
+  "input_size": 7,
+  "sample_checks": 3,
+  "timeout_check": "passed for child and descendant",
+  "source_sha256": {
+    "experiments\\measure_sample.py": "7277f45cc92d8e6ae5f4278928b14bbfb5575734f0caef4372c12622959e9e7c",
+    "experiments\\run_experiments.py": "704503512ca34a8bade686ca47a5db857938b50d7ae183d99f487018b56f037a",
+    "assignment4\\resources.py": "1b676a36bd18e368c62a93a8484ef6324d0e2436b3c967ffe4d8c00f319399a1",
+    "assignment4\\distributed.py": "3153b04c32ea96376dff2f00b2858f660f8eb11ec7a81c4f0fee738d33444a85",
+    "tests\\check_measurement_harness.py": "912debad55dd2f1aab2823db19f42a417e38d0290ff95b08d9d4adca33a7583b"
+  },
+  "pending_permission_guard": "passed",
+  "observations": [
+    {
+      "method": "basic",
+      "size": 7,
+      "requested_resources": 1,
+      "actual_threads": 1,
+      "actual_workers": 0,
+      "physical_machines": 1,
+      "timing_mode": "cold_method_setup_to_collected_result",
+      "end_to_end_seconds": 0.02316790004260838,
+      "input_load_seconds": 0.000817999942228198,
+      "setup_seconds": 0.022177399834617972,
+      "execution_seconds": 0.00017070001922547817,
+      "checksum": 7748,
+      "result_sha256": "4cfe2436624e19ad82902a5ec5a085b675973dacf8b4f17390b27f668cd0d958",
+      "numeric_type": "int32",
+      "logical_matrix_storage_bytes": 588,
+      "memory": {
+        "metric": "psutil process resident set size (RSS), sampled",
+        "requested_interval_seconds": 0.01,
+        "sample_count": 3,
+        "observation_errors": 0,
+        "sampling_window_seconds": 0.04379009990952909,
+        "sampled_max_process_tree_rss_bytes": 58560512,
+        "observed_process_count": 1,
+        "processes": [
+          {
+            "pid": 3308,
+            "created_at_epoch_seconds": 1796920498.319402,
+            "role": "client",
+            "sampled_max_rss_bytes": 58560512
+          }
+        ],
+        "limitations": "Not exact lifetime peaks; tree RSS is sequentially sampled, may double-count shared pages, and is not unique physical RAM. Root includes local scheduler and nanny objects; additional helper processes, if present, are support processes. Sampling surrounds the elapsed timer with small boundary overhead."
+      },
+      "worker_inventory": {},
+      "distributed_details": {},
+      "worker_transfer_counter_deltas": {},
+      "transfer_counter_scope": "Dask get_data task-size accounting; excludes input scatter coverage and protocol overhead; not wire bytes or physical-network cost"
+    },
+    {
+      "method": "parallel",
+      "size": 7,
+      "requested_resources": 2,
+      "actual_threads": 2,
+      "actual_workers": 0,
+      "physical_machines": 1,
+      "timing_mode": "cold_method_setup_to_collected_result",
+      "end_to_end_seconds": 0.014120599953457713,
+      "input_load_seconds": 0.0008280000183731318,
+      "setup_seconds": 0.012836499838158488,
+      "execution_seconds": 0.00045419996604323387,
+      "checksum": 7748,
+      "result_sha256": "4cfe2436624e19ad82902a5ec5a085b675973dacf8b4f17390b27f668cd0d958",
+      "numeric_type": "int32",
+      "logical_matrix_storage_bytes": 588,
+      "memory": {
+        "metric": "psutil process resident set size (RSS), sampled",
+        "requested_interval_seconds": 0.01,
+        "sample_count": 2,
+        "observation_errors": 0,
+        "sampling_window_seconds": 0.034795300103724,
+        "sampled_max_process_tree_rss_bytes": 58552320,
+        "observed_process_count": 1,
+        "processes": [
+          {
+            "pid": 25340,
+            "created_at_epoch_seconds": 1796920499.1720004,
+            "role": "client",
+            "sampled_max_rss_bytes": 58552320
+          }
+        ],
+        "limitations": "Not exact lifetime peaks; tree RSS is sequentially sampled, may double-count shared pages, and is not unique physical RAM. Root includes local scheduler and nanny objects; additional helper processes, if present, are support processes. Sampling surrounds the elapsed timer with small boundary overhead."
+      },
+      "worker_inventory": {},
+      "distributed_details": {},
+      "worker_transfer_counter_deltas": {},
+      "transfer_counter_scope": "Dask get_data task-size accounting; excludes input scatter coverage and protocol overhead; not wire bytes or physical-network cost"
+    },
+    {
+      "method": "distributed",
+      "size": 7,
+      "requested_resources": 2,
+      "actual_threads": 1,
+      "actual_workers": 2,
+      "physical_machines": 1,
+      "timing_mode": "cold_method_setup_to_collected_result",
+      "end_to_end_seconds": 1.37498790002428,
+      "input_load_seconds": 0.0009345000144094229,
+      "setup_seconds": 1.3096342000644654,
+      "execution_seconds": 0.06441719993017614,
+      "checksum": 7748,
+      "result_sha256": "4cfe2436624e19ad82902a5ec5a085b675973dacf8b4f17390b27f668cd0d958",
+      "numeric_type": "int32",
+      "logical_matrix_storage_bytes": 588,
+      "memory": {
+        "metric": "psutil process resident set size (RSS), sampled",
+        "requested_interval_seconds": 0.01,
+        "sample_count": 46,
+        "observation_errors": 0,
+        "sampling_window_seconds": 1.3971794000826776,
+        "sampled_max_process_tree_rss_bytes": 197431296,
+        "observed_process_count": 3,
+        "processes": [
+          {
+            "pid": 20596,
+            "created_at_epoch_seconds": 1796920500.0749269,
+            "role": "client_scheduler_and_supervisors",
+            "sampled_max_rss_bytes": 64929792
+          },
+          {
+            "pid": 21952,
+            "created_at_epoch_seconds": 1796920500.9728074,
+            "role": "computation_worker",
+            "sampled_max_rss_bytes": 66142208
+          },
+          {
+            "pid": 34744,
+            "created_at_epoch_seconds": 1796920500.9739003,
+            "role": "computation_worker",
+            "sampled_max_rss_bytes": 66359296
+          }
+        ],
+        "limitations": "Not exact lifetime peaks; tree RSS is sequentially sampled, may double-count shared pages, and is not unique physical RAM. Root includes local scheduler and nanny objects; additional helper processes, if present, are support processes. Sampling surrounds the elapsed timer with small boundary overhead."
+      },
+      "worker_inventory": {
+        "tcp://127.0.0.1:59835": {
+          "pid": 21952,
+          "hostname": "PC_Ale",
+          "threads": 1,
+          "native_thread_controls": {
+            "OMP_NUM_THREADS": "1",
+            "OMP_DYNAMIC": "FALSE",
+            "OMP_THREAD_LIMIT": "1",
+            "OMP_MAX_ACTIVE_LEVELS": "1",
+            "OMP_PROC_BIND": "FALSE",
+            "OMP_WAIT_POLICY": "PASSIVE",
+            "OPENBLAS_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1"
+          }
+        },
+        "tcp://127.0.0.1:59838": {
+          "pid": 34744,
+          "hostname": "PC_Ale",
+          "threads": 1,
+          "native_thread_controls": {
+            "OMP_NUM_THREADS": "1",
+            "OMP_DYNAMIC": "FALSE",
+            "OMP_THREAD_LIMIT": "1",
+            "OMP_MAX_ACTIVE_LEVELS": "1",
+            "OMP_PROC_BIND": "FALSE",
+            "OMP_WAIT_POLICY": "PASSIVE",
+            "OPENBLAS_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1"
+          }
+        }
+      },
+      "distributed_details": {
+        "partitions": [
+          {
+            "start": 0,
+            "stop": 3,
+            "worker": "tcp://127.0.0.1:59835"
+          },
+          {
+            "start": 3,
+            "stop": 7,
+            "worker": "tcp://127.0.0.1:59838"
+          }
+        ],
+        "task_processes": [
+          {
+            "worker": "tcp://127.0.0.1:59835",
+            "pid": 21952
+          },
+          {
+            "worker": "tcp://127.0.0.1:59838",
+            "pid": 34744
+          }
+        ],
+        "configured_workers": 2,
+        "active_workers": 2,
+        "physical_machines": 1,
+        "phases": {
+          "client_prepare_seconds": 0.0011463998816907406,
+          "broadcast_api_seconds": 0.03745189984329045,
+          "scatter_submit_seconds": 0.006769099971279502,
+          "completion_wait_seconds": 0.015427300008013844,
+          "gather_assembly_seconds": 0.003224099986255169
+        },
+        "worker_tasks": [
+          {
+            "worker": "tcp://127.0.0.1:59835",
+            "pid": 21952,
+            "task_seconds": 0.0001900000497698784
+          },
+          {
+            "worker": "tcp://127.0.0.1:59838",
+            "pid": 34744,
+            "task_seconds": 0.00020190002396702766
+          }
+        ],
+        "logical_input_payload_bytes": 588,
+        "logical_result_payload_bytes": 196
+      },
+      "worker_transfer_counter_deltas": {
+        "tcp://127.0.0.1:59835": {
+          "outgoing_task_bytes_total": 939,
+          "outgoing_requests_total": 2
+        },
+        "tcp://127.0.0.1:59838": {
+          "outgoing_task_bytes_total": 771,
+          "outgoing_requests_total": 1
+        }
+      },
+      "transfer_counter_scope": "Dask get_data task-size accounting; excludes input scatter coverage and protocol overhead; not wire bytes or physical-network cost"
+    }
+  ]
+}

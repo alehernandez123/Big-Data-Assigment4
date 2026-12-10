@@ -37,9 +37,10 @@ hash under build/. Input type, dimensionality, [0,10] values and the bound
 ## Distributed partitioning and placement
 
 The local cluster uses TCP over 127.0.0.1, separate worker processes and one
-Dask thread per worker. Dask's nanny supervision processes are additional
-processes, not additional computation workers or physical nodes. All processes
-run on ONE physical computer. This is not a multi-machine cluster.
+Dask thread per worker. The LocalCluster scheduler and nanny supervision objects run in the client
+process; they are not extra computation workers or physical nodes. Any other
+observed helper processes are accounted for separately. All processes run on
+ONE physical computer. This is not a multi-machine cluster.
 
 For p workers, worker i receives rows [floor(i*n/p),floor((i+1)*n/p)) of A.
 B is scattered with broadcast enabled. The framework may manage/reduce replicas;

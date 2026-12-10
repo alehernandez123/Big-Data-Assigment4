@@ -34,5 +34,8 @@
   "maximum_matrix_storage_bytes": 268435456,
   "maximum_worker_memory_bytes": 536870912,
   "scaling": "strong: hold matrix size fixed while varying worker count",
-  "status": "initial plan; no benchmark measurements collected"
+  "status": "measurement harness prepared; no performance campaign collected",
+  "timing_mode": "cold_method_setup_to_collected_result",
+  "memory_sampling_interval_seconds": 0.01,
+  "configuration_order_seed": 2026
 }
