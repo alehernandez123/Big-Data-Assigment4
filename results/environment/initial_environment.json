@@ -1,0 +1,38 @@
+{
+  "recorded_at_utc": "2026-12-10T16:07:06.713039+00:00",
+  "purpose": "Initial environment inventory, not benchmark results",
+  "physical_machine_count": 1,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\herna\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "hardware": {
+    "cpu": [
+      {
+        "Name": "AMD Ryzen 7 6800HS with Radeon Graphics         ",
+        "NumberOfCores": 8,
+        "NumberOfLogicalProcessors": 16
+      }
+    ],
+    "computer": {
+      "TotalPhysicalMemory": 16387997696
+    },
+    "os": {
+      "Caption": "Microsoft Windows 11 Home",
+      "Version": "10.0.22631"
+    }
+  },
+  "packages": {
+    "dask": null,
+    "distributed": null,
+    "numpy": "2.3.5",
+    "psutil": null,
+    "matplotlib": null
+  },
+  "gcc_path": "C:\\msys64\\ucrt64\\bin\\gcc.EXE",
+  "gcc_version": {
+    "returncode": 0,
+    "stdout": "gcc (Rev6, Built by MSYS2 project) 16.2.0\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+    "stderr": ""
+  },
+  "local_execution_instructor_permission": "pending"
+}

@@ -1,0 +1,38 @@
+{
+  "assignment": 4,
+  "framework": "dask.distributed",
+  "execution_mode": "single_machine_multiple_worker_processes",
+  "local_execution_instructor_permission": "pending",
+  "matrix_sizes": [
+    100,
+    250,
+    500,
+    1000
+  ],
+  "worker_counts": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "threads_per_worker": 1,
+  "parallel_thread_counts": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "numeric_type": "int32",
+  "input_seed": 42,
+  "input_generator": "Python random.Random; reset per size; generate A then B",
+  "input_minimum": 0,
+  "input_maximum": 10,
+  "warmups": 2,
+  "measured_repetitions": 5,
+  "maximum_seconds_per_configuration": 60,
+  "maximum_seconds_per_campaign": 600,
+  "maximum_matrix_storage_bytes": 268435456,
+  "maximum_worker_memory_bytes": 536870912,
+  "scaling": "strong: hold matrix size fixed while varying worker count",
+  "status": "initial plan; no benchmark measurements collected"
+}

@@ -1,0 +1,12 @@
+# Local tools and generated artefacts
+.venv/
+__pycache__/
+*.pyc
+build/
+*.exe
+*.dll
+*.o
+.dask-worker-space/
+dask-worker-space/
+data/generated/
+# Keep measured results, configuration and reproducibility evidence in Git.
