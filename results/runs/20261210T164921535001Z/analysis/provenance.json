@@ -1,0 +1,14 @@
+{
+  "source_directory": "C:\\Users\\herna\\OneDrive\\Documentos\\Universidad\\Asignaturas ULPGC\\Tercer Curso\\Big Data\\Big-Data-Assigment4\\results\\runs\\20261210T164921535001Z",
+  "data_kind": "recorded_campaign",
+  "input_sha256": {
+    "metadata.json": "40ca3ffbbeb52647e68502437d1f5857aa50b457ee86e040883f89da87494533",
+    "raw.csv": "4434f09c73e99ce36e9881d27d372c9ddefccfb269ad8211e7923c302282f238",
+    "status.csv": "19388d0485abd519e95f5943cea06ea364dc82a61c27882422206c92b396de4d",
+    "samples.jsonl": "271076b1cfbbccf430d5d481a1ce5f4671b6ecbe9e31726e2c2c5d6013b3a816"
+  },
+  "analysis_script_sha256": "c0c6985a63f7765e0f040ad982ab6db0d40981b0de72ad79dd97df14f7ae85f8",
+  "quartiles": "inclusive",
+  "complete_configurations": 36,
+  "matplotlib_version": "3.11.2"
+}

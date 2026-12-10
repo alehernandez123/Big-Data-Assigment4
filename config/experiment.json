@@ -34,8 +34,10 @@
   "maximum_matrix_storage_bytes": 268435456,
   "maximum_worker_memory_bytes": 536870912,
   "scaling": "strong: hold matrix size fixed while varying worker count",
-  "status": "measurement harness prepared; no performance campaign collected",
+  "status": "local campaign explicitly requested by the student; instructor permission not confirmed",
   "timing_mode": "cold_method_setup_to_collected_result",
   "memory_sampling_interval_seconds": 0.01,
-  "configuration_order_seed": 2026
+  "configuration_order_seed": 2026,
+  "local_execution_user_requested": true,
+  "study_scope": "Single physical machine; local TCP loopback and worker-process/framework overhead only"
 }

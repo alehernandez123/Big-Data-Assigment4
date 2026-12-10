@@ -72,20 +72,22 @@ def main():
         try:
             require_local_permission({"local_execution_instructor_permission":"pending"})
         except SystemExit as error:
-            if "instructor permission is pending" not in str(error):
+            if "no explicit local execution selection" not in str(error):
                 raise
         else:
-            raise AssertionError("Expected pending-permission campaign guard")
+            raise AssertionError("Expected explicit-local-selection campaign guard")
+    require_local_permission({"local_execution_instructor_permission":"pending",
+                              "local_execution_user_requested":True})
     report={"purpose":"Measurement harness functional checks only, not a performance/scaling campaign",
             "input_size":n,"sample_checks":3,"timeout_check":"passed for child and descendant",
             "source_sha256":{str(path.relative_to(ROOT)):hashlib.sha256(path.read_bytes()).hexdigest()
                              for path in [ROOT/"experiments/measure_sample.py",ROOT/"experiments/run_experiments.py",
                                           ROOT/"assignment4/resources.py",ROOT/"assignment4/distributed.py",Path(__file__).resolve()]},
-            "pending_permission_guard":"passed","observations":observations}
+            "explicit_local_selection_guard":"passed","observations":observations}
     target=ROOT/"results/validation/measurement_harness.json"
     target.parent.mkdir(parents=True,exist_ok=True)
     target.write_text(json.dumps(report,indent=2)+"\n")
-    print("PASS: three measurement paths, exact output hashes, per-worker RSS, timeout cleanup and pending-permission guard")
+    print("PASS: three measurement paths, exact output hashes, per-worker RSS, timeout cleanup and explicit-local-selection guard")
 
 if __name__=="__main__":
     main()

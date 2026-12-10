@@ -1,10 +1,12 @@
 # Assignment 4 - Measurement Protocol
 
-This protocol fixes the timing and resource definitions before performance
-campaigns. The current local-only instructor permission remains pending;
-run_experiments.py refuses to start the campaign until that permission has
-actually been confirmed and recorded as confirmed in config/experiment.json.
-Small functional checks are not a performance/scaling study or permission.
+This protocol fixes timing and resource definitions before performance
+campaigns. The student explicitly selected execution on one physical computer.
+That selection is recorded as local_execution_user_requested=true. Instructor
+permission remains pending and is NOT inferred or marked confirmed. Results
+must be labelled single-machine local execution; compliance with the course's
+local-execution condition still depends on the instructor's acceptance.
+Small functional checks remain separate from performance/scaling evidence.
 
 ## Commands (Windows PowerShell, repository root)
 
@@ -13,7 +15,7 @@ Small functional checks are not a performance/scaling study or permission.
 ./.venv/Scripts/python.exe tests/check_measurement_harness.py
 ```
 
-After instructor permission has been confirmed and recorded:
+For the explicitly selected single-machine campaign:
 
 ```powershell
 ./.venv/Scripts/python.exe experiments/run_experiments.py

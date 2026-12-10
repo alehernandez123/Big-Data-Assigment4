@@ -1,0 +1,441 @@
+{
+  "config": {
+    "assignment": 4,
+    "framework": "dask.distributed",
+    "execution_mode": "single_machine_multiple_worker_processes",
+    "local_execution_instructor_permission": "pending",
+    "matrix_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "worker_counts": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "threads_per_worker": 1,
+    "parallel_thread_counts": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "numeric_type": "int32",
+    "input_seed": 42,
+    "input_generator": "Python random.Random; reset per size; generate A then B",
+    "input_minimum": 0,
+    "input_maximum": 10,
+    "warmups": 2,
+    "measured_repetitions": 5,
+    "maximum_seconds_per_configuration": 60,
+    "maximum_seconds_per_campaign": 600,
+    "maximum_matrix_storage_bytes": 268435456,
+    "maximum_worker_memory_bytes": 536870912,
+    "scaling": "strong: hold matrix size fixed while varying worker count",
+    "status": "local campaign explicitly requested by the student; instructor permission not confirmed",
+    "timing_mode": "cold_method_setup_to_collected_result",
+    "memory_sampling_interval_seconds": 0.01,
+    "configuration_order_seed": 2026,
+    "local_execution_user_requested": true,
+    "study_scope": "Single physical machine; local TCP loopback and worker-process/framework overhead only"
+  },
+  "configuration_order": [
+    [
+      1000,
+      "parallel",
+      8
+    ],
+    [
+      250,
+      "parallel",
+      1
+    ],
+    [
+      250,
+      "parallel",
+      4
+    ],
+    [
+      500,
+      "distributed",
+      8
+    ],
+    [
+      100,
+      "distributed",
+      8
+    ],
+    [
+      250,
+      "distributed",
+      4
+    ],
+    [
+      250,
+      "basic",
+      1
+    ],
+    [
+      500,
+      "parallel",
+      4
+    ],
+    [
+      100,
+      "distributed",
+      1
+    ],
+    [
+      250,
+      "parallel",
+      2
+    ],
+    [
+      500,
+      "parallel",
+      8
+    ],
+    [
+      1000,
+      "distributed",
+      4
+    ],
+    [
+      100,
+      "parallel",
+      1
+    ],
+    [
+      500,
+      "distributed",
+      2
+    ],
+    [
+      100,
+      "parallel",
+      8
+    ],
+    [
+      100,
+      "parallel",
+      4
+    ],
+    [
+      100,
+      "parallel",
+      2
+    ],
+    [
+      100,
+      "basic",
+      1
+    ],
+    [
+      1000,
+      "parallel",
+      2
+    ],
+    [
+      250,
+      "distributed",
+      1
+    ],
+    [
+      500,
+      "distributed",
+      1
+    ],
+    [
+      250,
+      "distributed",
+      2
+    ],
+    [
+      500,
+      "distributed",
+      4
+    ],
+    [
+      500,
+      "basic",
+      1
+    ],
+    [
+      250,
+      "parallel",
+      8
+    ],
+    [
+      250,
+      "distributed",
+      8
+    ],
+    [
+      1000,
+      "basic",
+      1
+    ],
+    [
+      500,
+      "parallel",
+      1
+    ],
+    [
+      1000,
+      "parallel",
+      4
+    ],
+    [
+      1000,
+      "distributed",
+      8
+    ],
+    [
+      1000,
+      "parallel",
+      1
+    ],
+    [
+      100,
+      "distributed",
+      2
+    ],
+    [
+      1000,
+      "distributed",
+      2
+    ],
+    [
+      1000,
+      "distributed",
+      1
+    ],
+    [
+      500,
+      "parallel",
+      2
+    ],
+    [
+      100,
+      "distributed",
+      4
+    ]
+  ],
+  "input_sha256": {
+    "A_100.csv": "8f243045c0c810fe1f6680f01ab33c17871b5c88c0efc873a2f70568ed8dbe2c",
+    "B_100.csv": "1a3fd40492efea97c0a7c9fce7c0b7e7f0120ac53e1343c2824c7918a2c59a8a",
+    "A_250.csv": "3ce92bcc3f7be9e31365fc542891faea59ba4a1bd518a95fa3e442b7250fea04",
+    "B_250.csv": "9cd88091491f697ea72d80d0332e14596cb4c26cf5b827a795276ce4c29df886",
+    "A_500.csv": "7fc65d12fe7d1c00f68f4402cc8318623d5dcd68a351809b070bbeabb75c6535",
+    "B_500.csv": "738d49c49f16b765d43d789b6c38bacc1a37b914e086e0a52e32a7bcc40a17db",
+    "A_1000.csv": "d79f4cb11a7a340d9312c3c410afe1fd1a609a0cfe95983b470f6988b189e525",
+    "B_1000.csv": "a7a9dd00abdfeb35cd857bcb42853f93358651bd58f0c0a2f3890c26e933a4eb"
+  },
+  "source_sha256": {
+    "assignment4\\__init__.py": "deee7cbcb47e1b2918f75ca19ca51b420636b14695ea63277761f91c66d68f84",
+    "assignment4\\distributed.py": "3153b04c32ea96376dff2f00b2858f660f8eb11ec7a81c4f0fee738d33444a85",
+    "assignment4\\native.py": "b4a6a644d96d9b116daae9acc8595bbb7db37c62443f69c0465b76633f7454fe",
+    "assignment4\\resources.py": "1b676a36bd18e368c62a93a8484ef6324d0e2436b3c967ffe4d8c00f319399a1",
+    "c\\matrix_kernels.c": "39638f40523b6e838a6d571eb1a752119ae3d9aed74670decfe689d7c42a4bf4",
+    "experiments\\analyze_results.py": "c0c6985a63f7765e0f040ad982ab6db0d40981b0de72ad79dd97df14f7ae85f8",
+    "experiments\\build_native.py": "7fc8e0386e3df28f4b730f488ce7377389795f6548895a44f2ae5346069e0706",
+    "experiments\\inspect_environment.py": "9887dc63b861076d7872fcdf26cb61a645a04df0f498e1234d79aab31ce8e2b5",
+    "experiments\\measure_sample.py": "7277f45cc92d8e6ae5f4278928b14bbfb5575734f0caef4372c12622959e9e7c",
+    "experiments\\run_experiments.py": "fdd78fbed5d6d88da367fdfd37b8a061895a31ac92945bb446e1ce5e7a7b998a",
+    "requirements.txt": "5b5dd477178a9e5eae9a6ca1c85d8c2dd2d19f3a3a55be2791a9f73b8b64c456",
+    "config\\experiment.json": "9d717cf4cc114c94066c54690bb845f8030918e2ebccd707f3e6621f196b247b"
+  },
+  "build": {
+    "command": [
+      "gcc",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fopenmp",
+      "-shared",
+      "c/matrix_kernels.c",
+      "-o",
+      "build/matrix_kernels.dll"
+    ],
+    "compiler": "gcc (Rev6, Built by MSYS2 project) 16.2.0\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+    "source_sha256": "39638f40523b6e838a6d571eb1a752119ae3d9aed74670decfe689d7c42a4bf4"
+  },
+  "correctness": {
+    "purpose": "Correctness and worker placement only; not benchmark evidence",
+    "full_output_checks": 56,
+    "invalid_input_checks": 4,
+    "build": {
+      "command": [
+        "gcc",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-fopenmp",
+        "-shared",
+        "c/matrix_kernels.c",
+        "-o",
+        "build/matrix_kernels.dll"
+      ],
+      "compiler": "gcc (Rev6, Built by MSYS2 project) 16.2.0\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "source_sha256": "39638f40523b6e838a6d571eb1a752119ae3d9aed74670decfe689d7c42a4bf4"
+    },
+    "packages": {
+      "dask": "2026.11.0",
+      "distributed": "2026.11.0",
+      "numpy": "2.3.5",
+      "psutil": "7.2.2"
+    },
+    "source_sha256": {
+      "c\\matrix_kernels.c": "39638f40523b6e838a6d571eb1a752119ae3d9aed74670decfe689d7c42a4bf4",
+      "assignment4\\__init__.py": "deee7cbcb47e1b2918f75ca19ca51b420636b14695ea63277761f91c66d68f84",
+      "assignment4\\distributed.py": "3153b04c32ea96376dff2f00b2858f660f8eb11ec7a81c4f0fee738d33444a85",
+      "assignment4\\native.py": "b4a6a644d96d9b116daae9acc8595bbb7db37c62443f69c0465b76633f7454fe",
+      "assignment4\\resources.py": "1b676a36bd18e368c62a93a8484ef6324d0e2436b3c967ffe4d8c00f319399a1",
+      "tests\\check_correctness.py": "522bec6d46eb1f41e7c9991c35f47045348a79963738ee44343cabcd0e6efa28"
+    },
+    "reference": "Independent Python integer i-j-k loops",
+    "worker_records": [
+      {
+        "workers": 1,
+        "inventory": {
+          "tcp://127.0.0.1:53977": {
+            "pid": 760,
+            "hostname": "PC_Ale",
+            "threads": 1,
+            "native_thread_controls": {
+              "OMP_NUM_THREADS": "1",
+              "OMP_DYNAMIC": "FALSE",
+              "OMP_THREAD_LIMIT": "1",
+              "OMP_MAX_ACTIVE_LEVELS": "1",
+              "OMP_PROC_BIND": "FALSE",
+              "OMP_WAIT_POLICY": "PASSIVE",
+              "OPENBLAS_NUM_THREADS": "1",
+              "MKL_NUM_THREADS": "1",
+              "BLIS_NUM_THREADS": "1",
+              "NUMEXPR_NUM_THREADS": "1"
+            }
+          }
+        }
+      },
+      {
+        "workers": 2,
+        "inventory": {
+          "tcp://127.0.0.1:53996": {
+            "pid": 36276,
+            "hostname": "PC_Ale",
+            "threads": 1,
+            "native_thread_controls": {
+              "OMP_NUM_THREADS": "1",
+              "OMP_DYNAMIC": "FALSE",
+              "OMP_THREAD_LIMIT": "1",
+              "OMP_MAX_ACTIVE_LEVELS": "1",
+              "OMP_PROC_BIND": "FALSE",
+              "OMP_WAIT_POLICY": "PASSIVE",
+              "OPENBLAS_NUM_THREADS": "1",
+              "MKL_NUM_THREADS": "1",
+              "BLIS_NUM_THREADS": "1",
+              "NUMEXPR_NUM_THREADS": "1"
+            }
+          },
+          "tcp://127.0.0.1:53999": {
+            "pid": 9816,
+            "hostname": "PC_Ale",
+            "threads": 1,
+            "native_thread_controls": {
+              "OMP_NUM_THREADS": "1",
+              "OMP_DYNAMIC": "FALSE",
+              "OMP_THREAD_LIMIT": "1",
+              "OMP_MAX_ACTIVE_LEVELS": "1",
+              "OMP_PROC_BIND": "FALSE",
+              "OMP_WAIT_POLICY": "PASSIVE",
+              "OPENBLAS_NUM_THREADS": "1",
+              "MKL_NUM_THREADS": "1",
+              "BLIS_NUM_THREADS": "1",
+              "NUMEXPR_NUM_THREADS": "1"
+            }
+          }
+        }
+      },
+      {
+        "workers": 4,
+        "inventory": {
+          "tcp://127.0.0.1:54029": {
+            "pid": 30300,
+            "hostname": "PC_Ale",
+            "threads": 1,
+            "native_thread_controls": {
+              "OMP_NUM_THREADS": "1",
+              "OMP_DYNAMIC": "FALSE",
+              "OMP_THREAD_LIMIT": "1",
+              "OMP_MAX_ACTIVE_LEVELS": "1",
+              "OMP_PROC_BIND": "FALSE",
+              "OMP_WAIT_POLICY": "PASSIVE",
+              "OPENBLAS_NUM_THREADS": "1",
+              "MKL_NUM_THREADS": "1",
+              "BLIS_NUM_THREADS": "1",
+              "NUMEXPR_NUM_THREADS": "1"
+            }
+          },
+          "tcp://127.0.0.1:54032": {
+            "pid": 12724,
+            "hostname": "PC_Ale",
+            "threads": 1,
+            "native_thread_controls": {
+              "OMP_NUM_THREADS": "1",
+              "OMP_DYNAMIC": "FALSE",
+              "OMP_THREAD_LIMIT": "1",
+              "OMP_MAX_ACTIVE_LEVELS": "1",
+              "OMP_PROC_BIND": "FALSE",
+              "OMP_WAIT_POLICY": "PASSIVE",
+              "OPENBLAS_NUM_THREADS": "1",
+              "MKL_NUM_THREADS": "1",
+              "BLIS_NUM_THREADS": "1",
+              "NUMEXPR_NUM_THREADS": "1"
+            }
+          },
+          "tcp://127.0.0.1:54035": {
+            "pid": 7640,
+            "hostname": "PC_Ale",
+            "threads": 1,
+            "native_thread_controls": {
+              "OMP_NUM_THREADS": "1",
+              "OMP_DYNAMIC": "FALSE",
+              "OMP_THREAD_LIMIT": "1",
+              "OMP_MAX_ACTIVE_LEVELS": "1",
+              "OMP_PROC_BIND": "FALSE",
+              "OMP_WAIT_POLICY": "PASSIVE",
+              "OPENBLAS_NUM_THREADS": "1",
+              "MKL_NUM_THREADS": "1",
+              "BLIS_NUM_THREADS": "1",
+              "NUMEXPR_NUM_THREADS": "1"
+            }
+          },
+          "tcp://127.0.0.1:54038": {
+            "pid": 9512,
+            "hostname": "PC_Ale",
+            "threads": 1,
+            "native_thread_controls": {
+              "OMP_NUM_THREADS": "1",
+              "OMP_DYNAMIC": "FALSE",
+              "OMP_THREAD_LIMIT": "1",
+              "OMP_MAX_ACTIVE_LEVELS": "1",
+              "OMP_PROC_BIND": "FALSE",
+              "OMP_WAIT_POLICY": "PASSIVE",
+              "OPENBLAS_NUM_THREADS": "1",
+              "MKL_NUM_THREADS": "1",
+              "BLIS_NUM_THREADS": "1",
+              "NUMEXPR_NUM_THREADS": "1"
+            }
+          }
+        }
+      }
+    ],
+    "physical_machines": 1,
+    "local_execution_instructor_permission": "pending"
+  }
+}

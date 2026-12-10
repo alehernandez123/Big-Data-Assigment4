@@ -1,7 +1,8 @@
 # Analysis and reproducible figures
 
-This analysis is prepared before the performance campaign. No study results
-or scaling conclusions are available yet. Functional tests use temporary,
+This analysis was prepared before the performance campaign. The recorded
+single-machine campaign is results/runs/20261210T164921535001Z; its RESULTS.md
+contains actual findings. Functional tests continue to use temporary,
 explicitly synthetic fixtures; their values are never evidence about this CPU
 or framework. Fixture plots carry a SYNTHETIC TEST DATA watermark and are not
 stored as measured results in the repository.
@@ -23,8 +24,9 @@ Only after an actual campaign exists, use its exact timestamped directory:
 
 Use --tables-only to generate CSV/documentation without figures. Analysis does
 not execute multiplication, create workers, alter raw observations or grant
-permission for a local performance campaign. That pending prerequisite remains
-unchanged. Only one explicit campaign is analysed; no automatic pooling occurs.
+instructor permission for a local performance campaign. The explicit local
+execution selection and instructor acceptance are recorded separately. Only one
+explicit campaign is analysed; no automatic pooling occurs.
 
 ## Integrity checks
 

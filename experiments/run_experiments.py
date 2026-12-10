@@ -1,6 +1,7 @@
 """Run the declared Assignment 4 campaign; --dry-run does not benchmark.
 
-Local performance execution requires confirmed instructor permission in config.
+Local execution is explicitly selected by the student; instructor permission
+is recorded independently and is not inferred from that selection.
 Every repetition is an isolated Python process with cold native/cluster setup.
 """
 import argparse
@@ -60,8 +61,9 @@ def generate_inputs(config):
     return hashes
 
 def require_local_permission(config):
-    if config["local_execution_instructor_permission"] != "confirmed":
-        raise SystemExit("Local performance campaign not started: instructor permission is pending. Confirm it before updating config.")
+    if (config["local_execution_instructor_permission"] != "confirmed"
+            and not config.get("local_execution_user_requested", False)):
+        raise SystemExit("Local performance campaign not started: no explicit local execution selection is recorded.")
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)

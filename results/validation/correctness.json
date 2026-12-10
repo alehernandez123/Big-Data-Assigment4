@@ -37,8 +37,8 @@
     {
       "workers": 1,
       "inventory": {
-        "tcp://127.0.0.1:59855": {
-          "pid": 31188,
+        "tcp://127.0.0.1:53977": {
+          "pid": 760,
           "hostname": "PC_Ale",
           "threads": 1,
           "native_thread_controls": {
@@ -59,8 +59,8 @@
     {
       "workers": 2,
       "inventory": {
-        "tcp://127.0.0.1:59874": {
-          "pid": 18992,
+        "tcp://127.0.0.1:53996": {
+          "pid": 36276,
           "hostname": "PC_Ale",
           "threads": 1,
           "native_thread_controls": {
@@ -76,8 +76,8 @@
             "NUMEXPR_NUM_THREADS": "1"
           }
         },
-        "tcp://127.0.0.1:59877": {
-          "pid": 3724,
+        "tcp://127.0.0.1:53999": {
+          "pid": 9816,
           "hostname": "PC_Ale",
           "threads": 1,
           "native_thread_controls": {
@@ -98,8 +98,8 @@
     {
       "workers": 4,
       "inventory": {
-        "tcp://127.0.0.1:59908": {
-          "pid": 24928,
+        "tcp://127.0.0.1:54029": {
+          "pid": 30300,
           "hostname": "PC_Ale",
           "threads": 1,
           "native_thread_controls": {
@@ -115,8 +115,8 @@
             "NUMEXPR_NUM_THREADS": "1"
           }
         },
-        "tcp://127.0.0.1:59911": {
-          "pid": 19664,
+        "tcp://127.0.0.1:54032": {
+          "pid": 12724,
           "hostname": "PC_Ale",
           "threads": 1,
           "native_thread_controls": {
@@ -132,8 +132,8 @@
             "NUMEXPR_NUM_THREADS": "1"
           }
         },
-        "tcp://127.0.0.1:59914": {
-          "pid": 16644,
+        "tcp://127.0.0.1:54035": {
+          "pid": 7640,
           "hostname": "PC_Ale",
           "threads": 1,
           "native_thread_controls": {
@@ -149,8 +149,8 @@
             "NUMEXPR_NUM_THREADS": "1"
           }
         },
-        "tcp://127.0.0.1:59917": {
-          "pid": 36468,
+        "tcp://127.0.0.1:54038": {
+          "pid": 9512,
           "hostname": "PC_Ale",
           "threads": 1,
           "native_thread_controls": {
